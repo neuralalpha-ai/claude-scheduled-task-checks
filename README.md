@@ -60,7 +60,7 @@ Linux (GNU bash 5.2, GNU coreutils 9.4), with the cases listed in [the write-up]
 
 ## Background
 
-Why "Succeeded" isn't "done", with the issue reports and the test cases: (article link added on publication)
+Why "Succeeded" isn't "done", with the issue reports and the test cases: https://neuralalphaai.substack.com/p/claude-code-scheduled-task-says-succeeded
 
 ## More
 
