@@ -58,6 +58,10 @@ Linux (GNU bash 5.2, GNU coreutils 9.4), with the cases listed in [the write-up]
 
 [`checklist/stopped-scheduled-tasks-checklist.md`](checklist/stopped-scheduled-tasks-checklist.md) is the 19-item checklist as plain Markdown you can copy and edit.
 
+## Newsletter
+
+New checks like these go out in a free newsletter, about one practical post a week: https://neuralalphaai.substack.com/?utm_source=github&utm_medium=readme
+
 ## Background
 
 Why "Succeeded" isn't "done", with the issue reports and the test cases: https://neuralalphaai.substack.com/p/claude-code-scheduled-task-says-succeeded
